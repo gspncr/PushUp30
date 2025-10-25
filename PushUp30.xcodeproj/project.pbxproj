@@ -11,6 +11,13 @@
 		DE7AE4CA2EACF27700FF97CF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4C92EACF27700FF97CF /* ContentView.swift */; };
 		DE7AE4CC2EACF27800FF97CF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DE7AE4CB2EACF27800FF97CF /* Assets.xcassets */; };
 		DE7AE4CF2EACF27800FF97CF /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DE7AE4CE2EACF27800FF97CF /* Preview Assets.xcassets */; };
+		DE7AE4D62EACF2ED00FF97CF /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4D52EACF2ED00FF97CF /* Models.swift */; };
+		DE7AE4D82EACF30600FF97CF /* ChallengeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4D72EACF30600FF97CF /* ChallengeStore.swift */; };
+		DE7AE4DA2EACF35A00FF97CF /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4D92EACF35A00FF97CF /* HistoryView.swift */; };
+		DE7AE4DC2EACF36E00FF97CF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4DB2EACF36E00FF97CF /* SettingsView.swift */; };
+		DE7AE4DE2EACF99C00FF97CF /* DayDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4DD2EACF99C00FF97CF /* DayDetailView.swift */; };
+		DE7AE4E02EACFB8F00FF97CF /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4DF2EACFB8F00FF97CF /* Theme.swift */; };
+		DE7AE4E42EAD2D6900FF97CF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DE7AE4E32EAD2D6900FF97CF /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +26,13 @@
 		DE7AE4C92EACF27700FF97CF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		DE7AE4CB2EACF27800FF97CF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		DE7AE4CE2EACF27800FF97CF /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		DE7AE4D52EACF2ED00FF97CF /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		DE7AE4D72EACF30600FF97CF /* ChallengeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeStore.swift; sourceTree = "<group>"; };
+		DE7AE4D92EACF35A00FF97CF /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		DE7AE4DB2EACF36E00FF97CF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		DE7AE4DD2EACF99C00FF97CF /* DayDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDetailView.swift; sourceTree = "<group>"; };
+		DE7AE4DF2EACFB8F00FF97CF /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		DE7AE4E32EAD2D6900FF97CF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,6 +67,13 @@
 			children = (
 				DE7AE4C72EACF27700FF97CF /* PushUp30App.swift */,
 				DE7AE4C92EACF27700FF97CF /* ContentView.swift */,
+				DE7AE4D52EACF2ED00FF97CF /* Models.swift */,
+				DE7AE4D72EACF30600FF97CF /* ChallengeStore.swift */,
+				DE7AE4DB2EACF36E00FF97CF /* SettingsView.swift */,
+				DE7AE4DD2EACF99C00FF97CF /* DayDetailView.swift */,
+				DE7AE4D92EACF35A00FF97CF /* HistoryView.swift */,
+				DE7AE4DF2EACFB8F00FF97CF /* Theme.swift */,
+				DE7AE4E32EAD2D6900FF97CF /* PrivacyInfo.xcprivacy */,
 				DE7AE4CB2EACF27800FF97CF /* Assets.xcassets */,
 				DE7AE4CD2EACF27800FF97CF /* Preview Content */,
 			);
@@ -125,6 +146,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DE7AE4E42EAD2D6900FF97CF /* PrivacyInfo.xcprivacy in Resources */,
 				DE7AE4CF2EACF27800FF97CF /* Preview Assets.xcassets in Resources */,
 				DE7AE4CC2EACF27800FF97CF /* Assets.xcassets in Resources */,
 			);
@@ -137,8 +159,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DE7AE4D62EACF2ED00FF97CF /* Models.swift in Sources */,
+				DE7AE4E02EACFB8F00FF97CF /* Theme.swift in Sources */,
 				DE7AE4CA2EACF27700FF97CF /* ContentView.swift in Sources */,
+				DE7AE4DA2EACF35A00FF97CF /* HistoryView.swift in Sources */,
+				DE7AE4DC2EACF36E00FF97CF /* SettingsView.swift in Sources */,
 				DE7AE4C82EACF27700FF97CF /* PushUp30App.swift in Sources */,
+				DE7AE4D82EACF30600FF97CF /* ChallengeStore.swift in Sources */,
+				DE7AE4DE2EACF99C00FF97CF /* DayDetailView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -269,17 +297,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"PushUp30/Preview Content\"";
 				DEVELOPMENT_TEAM = MCZV2J63G7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Push Up 30";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -287,9 +318,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.gspncr.PushUp30;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -298,17 +333,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"PushUp30/Preview Content\"";
 				DEVELOPMENT_TEAM = MCZV2J63G7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Push Up 30";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -316,9 +354,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.gspncr.PushUp30;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};

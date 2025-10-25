@@ -1,0 +1,89 @@
+# Xcode
+#
+build/
+DerivedData/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.xcworkspace/xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+#
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods
+#
+Pods/
+Podfile.lock
+
+# Carthage
+#
+Carthage/Build/
+
+# Fastlane
+#
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# iOS
+#
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# User data
+#
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.pbxuser
+
+# macOS metadata
+#
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment files (if you ever add API keys)
+#
+.env
+.env.*
+
+# Logs
+#
+*.log
+xcdebugger/
+
+# Temporary files
+#
+*.swp
+*.swo
+*.tmp
+
+# Xcode Cloud / CI
+#
+ci_post_clone.sh
+ci_scripts/
+
+# Swift Playgrounds
+#
+timeline.xctimeline
+playground.xcworkspace/
+
+# Asset catalog generated files
+#
+*.appiconset/*.png
+*.appiconset/Contents.json
+
+# Local Preview files
+#
+*.preview-thumbnails
+*.preview-thumbnails/
+*.preview-thumbnails/*
