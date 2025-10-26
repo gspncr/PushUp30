@@ -3,10 +3,11 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 63;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		DE5049EA2EAD8B1200EE289D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DE5049E92EAD8B1200EE289D /* PrivacyInfo.xcprivacy */; };
 		DE7AE4C82EACF27700FF97CF /* PushUp30App.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4C72EACF27700FF97CF /* PushUp30App.swift */; };
 		DE7AE4CA2EACF27700FF97CF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4C92EACF27700FF97CF /* ContentView.swift */; };
 		DE7AE4CC2EACF27800FF97CF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DE7AE4CB2EACF27800FF97CF /* Assets.xcassets */; };
@@ -17,10 +18,10 @@
 		DE7AE4DC2EACF36E00FF97CF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4DB2EACF36E00FF97CF /* SettingsView.swift */; };
 		DE7AE4DE2EACF99C00FF97CF /* DayDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4DD2EACF99C00FF97CF /* DayDetailView.swift */; };
 		DE7AE4E02EACFB8F00FF97CF /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7AE4DF2EACFB8F00FF97CF /* Theme.swift */; };
-		DE7AE4E42EAD2D6900FF97CF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DE7AE4E32EAD2D6900FF97CF /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		DE5049E92EAD8B1200EE289D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		DE7AE4C42EACF27700FF97CF /* PushUp30.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PushUp30.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DE7AE4C72EACF27700FF97CF /* PushUp30App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushUp30App.swift; sourceTree = "<group>"; };
 		DE7AE4C92EACF27700FF97CF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -32,7 +33,6 @@
 		DE7AE4DB2EACF36E00FF97CF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		DE7AE4DD2EACF99C00FF97CF /* DayDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDetailView.swift; sourceTree = "<group>"; };
 		DE7AE4DF2EACFB8F00FF97CF /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
-		DE7AE4E32EAD2D6900FF97CF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -49,6 +49,7 @@
 		DE7AE4BB2EACF27700FF97CF = {
 			isa = PBXGroup;
 			children = (
+				DE5049E92EAD8B1200EE289D /* PrivacyInfo.xcprivacy */,
 				DE7AE4C62EACF27700FF97CF /* PushUp30 */,
 				DE7AE4C52EACF27700FF97CF /* Products */,
 			);
@@ -73,7 +74,6 @@
 				DE7AE4DD2EACF99C00FF97CF /* DayDetailView.swift */,
 				DE7AE4D92EACF35A00FF97CF /* HistoryView.swift */,
 				DE7AE4DF2EACFB8F00FF97CF /* Theme.swift */,
-				DE7AE4E32EAD2D6900FF97CF /* PrivacyInfo.xcprivacy */,
 				DE7AE4CB2EACF27800FF97CF /* Assets.xcassets */,
 				DE7AE4CD2EACF27800FF97CF /* Preview Content */,
 			);
@@ -124,7 +124,7 @@
 				};
 			};
 			buildConfigurationList = DE7AE4BF2EACF27700FF97CF /* Build configuration list for PBXProject "PushUp30" */;
-			compatibilityVersion = "Xcode 14.0";
+			compatibilityVersion = "Xcode 15.3";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -146,7 +146,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DE7AE4E42EAD2D6900FF97CF /* PrivacyInfo.xcprivacy in Resources */,
+				DE5049EA2EAD8B1200EE289D /* PrivacyInfo.xcprivacy in Resources */,
 				DE7AE4CF2EACF27800FF97CF /* Preview Assets.xcassets in Resources */,
 				DE7AE4CC2EACF27800FF97CF /* Assets.xcassets in Resources */,
 			);
@@ -305,7 +305,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Push Up 30";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -341,7 +341,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Push Up 30";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
